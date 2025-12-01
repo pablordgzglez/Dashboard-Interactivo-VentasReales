@@ -173,7 +173,7 @@ Incluye la memoria explicativa con:
 - Qué aporta cada pestaña
 - Cómo interpretar los gráficos
 
-Esta pestaña integra la memoria dentro del propio dashboard, cumpliendo el requisito del trabajo.
+Esta pestaña integra la memoria y el análisis dentro del propio dashboard.
 
 ---
 
@@ -215,4 +215,3 @@ Estas variables permiten analizar el negocio desde múltiples perspectivas:
 
 **Pablo Rodríguez González**  
 Grado en Ingeniería Matemática e Inteligencia Artificial – ICAI  
-Trabajo Final: Visualización de Datos
